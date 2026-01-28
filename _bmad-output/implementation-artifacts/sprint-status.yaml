@@ -1,0 +1,73 @@
+# Sprint Status - Coiffeur v2
+# generated: 2026-01-24
+# project: Coiffeur v2
+# project_key: coiffeur-v2
+# tracking_system: file-system
+# story_location: _bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review
+#   - done: Story completed
+
+generated: "2026-01-24"
+project: "Coiffeur v2"
+project_key: "coiffeur-v2"
+tracking_system: "file-system"
+story_location: "_bmad-output/implementation-artifacts"
+
+development_status:
+  # Epic 1: Foundation & Multi-Tenancy
+  epic-1: done
+  1-1-subdomain-middleware-routing: done
+  1-2-tenant-resolution-context: done
+  1-3-rls-policies-enforcement: done
+  1-4-tenant-provisioning-json-upload: done
+  epic-1-retrospective: optional
+
+  # Epic 2: Client Booking Experience
+  epic-2: done
+  2-1-service-list-display: done
+  2-2-time-slot-selection: done
+  2-3-guest-phone-number-entry: done
+  2-4-booking-confirmation-screen: done
+  2-5-sms-confirmation: done
+  2-6-sms-reminder: partial # Code exists but no cron/scheduler
+  epic-2-retrospective: optional
+
+  # Epic 3: Staff Authentication & Dashboard
+  epic-3: in-progress
+  3-1-staff-login-email-password: done
+  3-2-day-view-agenda: done # Fully implemented with timeline, navigation, current time indicator
+  3-3-week-view-agenda: done # View toggle, 7-day summary cards, week navigation
+  3-4-admin-impersonation: backlog
+  epic-3-retrospective: optional
+
+  # Epic 4: Appointment Management
+  epic-4: in-progress # Partially implemented
+  4-1-create-appointment-manually: done # NewBookingModal.tsx with SMS
+  4-2-edit-appointment: backlog
+  4-3-cancel-appointment: done # AppointmentDetailsModal.tsx with 2-click confirm + SMS
+  4-4-create-blocker: done # BlockSlotModal.tsx + BlockedSlotDetailsModal.tsx (create + delete)
+  4-5-real-time-booking-notifications: backlog
+  epic-4-retrospective: optional
+
+  # Epic 5: Checkout & POS
+  epic-5: in-progress
+  5-1-appointment-checkout: done
+  5-2-auto-stock-decrement: backlog
+  5-3-z-ticket-end-of-day-report: in-progress
+  epic-5-retrospective: optional
+
+# Bug Fixes Applied (2026-01-25)
+# - Fixed availability.ts to include blocked_slots in slot calculation
+

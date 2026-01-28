@@ -1,0 +1,61 @@
+{
+    "tenant": {
+        "name": "Barbier de Sevran",
+        "slug": "sevran",
+        "primary_color": "#1A1A1A",
+        "opening_hours": {
+            "monday": {
+                "open": "09:00",
+                "close": "19:00"
+            },
+            "tuesday": {
+                "open": "09:00",
+                "close": "19:00"
+            },
+            "wednesday": {
+                "open": "09:00",
+                "close": "19:00"
+            },
+            "thursday": {
+                "open": "09:00",
+                "close": "19:00"
+            },
+            "friday": {
+                "open": "09:00",
+                "close": "19:00"
+            },
+            "saturday": {
+                "open": "09:00",
+                "close": "18:00"
+            },
+            "sunday": null
+        }
+    },
+    "services": [
+        {
+            "name": "Coupe Classique",
+            "description": "Coupe ciseaux et tondeuse, finition rasoir.",
+            "duration_minutes": 30,
+            "price": 25.0
+        },
+        {
+            "name": "Taille de Barbe",
+            "description": "Taille et mise en forme avec serviette chaude.",
+            "duration_minutes": 20,
+            "price": 15.0
+        },
+        {
+            "name": "Forfait Complet",
+            "description": "Coupe + Barbe + Soin visage.",
+            "duration_minutes": 60,
+            "price": 45.0
+        }
+    ],
+    "staff": [
+        {
+            "full_name": "Karim le Barbier",
+            "role": "owner",
+            "email": "karim@barbier-sevran.com"
+        }
+    ]
+}
